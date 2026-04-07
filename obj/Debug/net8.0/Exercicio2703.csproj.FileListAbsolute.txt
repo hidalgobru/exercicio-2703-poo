@@ -1,0 +1,14 @@
+C:\Users\0220482423035\source\repos\Exercicio2703\Exercicio2703\bin\Debug\net8.0\Exercicio2703.exe
+C:\Users\0220482423035\source\repos\Exercicio2703\Exercicio2703\bin\Debug\net8.0\Exercicio2703.deps.json
+C:\Users\0220482423035\source\repos\Exercicio2703\Exercicio2703\bin\Debug\net8.0\Exercicio2703.runtimeconfig.json
+C:\Users\0220482423035\source\repos\Exercicio2703\Exercicio2703\bin\Debug\net8.0\Exercicio2703.dll
+C:\Users\0220482423035\source\repos\Exercicio2703\Exercicio2703\bin\Debug\net8.0\Exercicio2703.pdb
+C:\Users\0220482423035\source\repos\Exercicio2703\Exercicio2703\obj\Debug\net8.0\Exercicio2703.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\0220482423035\source\repos\Exercicio2703\Exercicio2703\obj\Debug\net8.0\Exercicio2703.AssemblyInfoInputs.cache
+C:\Users\0220482423035\source\repos\Exercicio2703\Exercicio2703\obj\Debug\net8.0\Exercicio2703.AssemblyInfo.cs
+C:\Users\0220482423035\source\repos\Exercicio2703\Exercicio2703\obj\Debug\net8.0\Exercicio2703.csproj.CoreCompileInputs.cache
+C:\Users\0220482423035\source\repos\Exercicio2703\Exercicio2703\obj\Debug\net8.0\Exercicio2703.dll
+C:\Users\0220482423035\source\repos\Exercicio2703\Exercicio2703\obj\Debug\net8.0\refint\Exercicio2703.dll
+C:\Users\0220482423035\source\repos\Exercicio2703\Exercicio2703\obj\Debug\net8.0\Exercicio2703.pdb
+C:\Users\0220482423035\source\repos\Exercicio2703\Exercicio2703\obj\Debug\net8.0\Exercicio2703.genruntimeconfig.cache
+C:\Users\0220482423035\source\repos\Exercicio2703\Exercicio2703\obj\Debug\net8.0\ref\Exercicio2703.dll
